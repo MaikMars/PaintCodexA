@@ -1,0 +1,52 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Keystore files (importante no subirlos)
+*.jks
+*.keystore
+
+# Log / temp files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Capture files
+captures/
+
+# Kotlin
+*.kotlin_module
+
+# NDK
+obj/
+
+# Others
+.cxx/
+.externalNativeBuild/
+
+# Generated files
+*.apk
+*.ap_
+output.json
+
+# IntelliJ
+out/
+
+# Proguard
+proguard/
+
+# Misc
+*.hprof
